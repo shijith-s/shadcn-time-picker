@@ -6,8 +6,8 @@ import { cn } from "@/lib/utils";
 
 const TYPING_INTERVAL = 2000;
 
-export function formatTimeSegment(value: number | undefined) {
-  if (!value && value != 0) return undefined;
+export function formatTimeSegment(value: number | undefined): string {
+  if (!value && value != 0) return "";
   return String(value).padStart(2, "0");
 }
 
